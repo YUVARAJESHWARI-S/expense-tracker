@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <header>
+            <h1>Smart Expense Tracker</h1>
+            <p>Manage your money smartly!</p>
+        </header>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Income</h3>
+                <h2>₹<span id="incomeDisplay">0</span></h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Expense</h3>
+                <h2>₹<span id="expenseDisplay">0</span></h2>
+            </div>
+
+            <div class="card">
+                <h3>Balance</h3>
+                <h2>₹<span id="balanceDisplay">0</span></h2>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Monthly Summary</h2>
+            <input type="month" id="monthFilter">
+            <h3>Selected Month Expense: ₹<span id="monthlyExpense">0</span></h3>
+        </section>
+
+        <section class="box">
+            <h2 id="formTitle">Add Transaction</h2>
+
+            <input type="text" id="description" placeholder="Description">
+
+            <input type="number" id="amount" placeholder="Amount" min="0.01" step="0.01">
+
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+            <select id="category">
+                <option value="Salary">Salary</option>
+                <option value="Food">Food</option>
+                <option value="Travel">Travel</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Education">Education</option>
+                <option value="Bills">Bills</option>
+                <option value="Health">Health</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <button id="addBtn">Add Transaction</button>
+            <button id="cancelBtn" class="secondary" hidden>Cancel Edit</button>
+        </section>
+
+        <section class="box">
+            <h2>Transaction History</h2>
+
+            <input type="text" id="searchInput" placeholder="Search transaction...">
+
+            <select id="filterType">
+                <option value="all">All Transactions</option>
+                <option value="income">Income Only</option>
+                <option value="expense">Expense Only</option>
+            </select>
+
+            <ul id="transactionList"></ul>
+        </section>
+
+        <section class="box">
+            <h2>Expense Chart</h2>
+            <canvas id="expenseChart"></canvas>
+        </section>
+
+        <footer>
+            <p>Smart Expense Tracker © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F2EDE5;
+    color: #4B382A;
+    padding: 25px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #5C4033;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #6B4F3A;
+    margin-bottom: 15px;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(80, 55, 35, 0.08);
+    border: 1px solid #E5D8C8;
+}
+
+.card h3 {
+    color: #927B65;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #5C4033;
+}
+
+.section {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(80, 55, 35, 0.08);
+    border: 1px solid #E5D8C8;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #D6C4B0;
+    border-radius: 8px;
+    background: #FAF7F2;
+    color: #4B382A;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #8B6B4F;
+}
+
+button {
+    background: #795C43;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #5C4033;
+}
+
+#cancelBtn {
+    background: #A58B73;
+}
+
+#transactionList {
+    list-style: none;
+}
+
+#transactionList li {
+    background: #FAF7F2;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #E5D8C8;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#expenseChart {
+    max-width: 450px;
+    max-height: 350px;
+    margin: auto;
+}
+
+.chart-container {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    text-align: center;
+    border: 1px solid #E5D8C8;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 15px;
+    }
+
+    #transactionList li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
